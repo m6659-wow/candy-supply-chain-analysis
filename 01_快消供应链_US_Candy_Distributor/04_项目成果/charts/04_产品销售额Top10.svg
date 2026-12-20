@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="454" viewBox="0 0 880 454" role="img" aria-label="产品销售额 Top 10（2021–2024 合计）">
+<style>text{font-family:PingFang SC, Microsoft YaHei, Segoe UI, system-ui, -apple-system, sans-serif;}</style>
+<rect width="880" height="454" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#191919">产品销售额 Top 10（2021–2024 合计）</text>
+<text x="24" y="49" font-size="11.5" fill="#666666">5 款巧克力产品贡献 92.88% 销售额与 95.06% 毛利，收入高度集中</text>
+<text x="24" y="444" font-size="10" fill="#666666">口径：按产品汇总 SUM(Sales)；完整 15 个产品见 Excel 看板与 tables/03</text>
+<line x1="304.0" y1="70" x2="304.0" y2="414" stroke="#c2c2c2" stroke-width="1"/>
+<text x="304.0" y="430" text-anchor="middle" font-size="10.5" fill="#666666">0</text>
+<line x1="426.5" y1="70" x2="426.5" y2="414" stroke="#e7e7e7" stroke-width="1"/>
+<text x="426.5" y="430" text-anchor="middle" font-size="10.5" fill="#666666">10,000</text>
+<line x1="549.0" y1="70" x2="549.0" y2="414" stroke="#e7e7e7" stroke-width="1"/>
+<text x="549.0" y="430" text-anchor="middle" font-size="10.5" fill="#666666">20,000</text>
+<line x1="671.5" y1="70" x2="671.5" y2="414" stroke="#e7e7e7" stroke-width="1"/>
+<text x="671.5" y="430" text-anchor="middle" font-size="10.5" fill="#666666">30,000</text>
+<line x1="794.0" y1="70" x2="794.0" y2="414" stroke="#e7e7e7" stroke-width="1"/>
+<text x="794.0" y="430" text-anchor="middle" font-size="10.5" fill="#666666">40,000</text>
+<path d="M304.0,82.0 L648.9,82.0 Q652.9,82.0 652.9,86.0 L652.9,96.0 Q652.9,100.0 648.9,100.0 L304.0,100.0 Z" fill="#257de0"><title>Wonka Bar - Triple Dazzle Caramel：$28,485</title></path>
+<text x="294" y="95.0" text-anchor="end" font-size="11.5" fill="#191919">Wonka Bar - Triple Dazzle Caramel</text>
+<text x="660.9" y="95.0" font-size="11.5" font-weight="600" fill="#191919">$28,485</text>
+<path d="M304.0,116.0 L641.5,116.0 Q645.5,116.0 645.5,120.0 L645.5,130.0 Q645.5,134.0 641.5,134.0 L304.0,134.0 Z" fill="#257de0"><title>Wonka Bar -Scrumdiddlyumptious：$27,875</title></path>
+<text x="294" y="129.0" text-anchor="end" font-size="11.5" fill="#191919">Wonka Bar -Scrumdiddlyumptious</text>
+<text x="653.5" y="129.0" font-size="11.5" font-weight="600" fill="#191919">$27,875</text>
+<path d="M304.0,150.0 L629.1,150.0 Q633.1,150.0 633.1,154.0 L633.1,164.0 Q633.1,168.0 629.1,168.0 L304.0,168.0 Z" fill="#257de0"><title>Wonka Bar - Milk Chocolate：$26,868</title></path>
+<text x="294" y="163.0" text-anchor="end" font-size="11.5" fill="#191919">Wonka Bar - Milk Chocolate</text>
+<text x="641.1" y="163.0" font-size="11.5" font-weight="600" fill="#191919">$26,868</text>
+<path d="M304.0,184.0 L604.9,184.0 Q608.9,184.0 608.9,188.0 L608.9,198.0 Q608.9,202.0 604.9,202.0 L304.0,202.0 Z" fill="#257de0"><title>Wonka Bar - Fudge Mallows：$24,890</title></path>
+<text x="294" y="197.0" text-anchor="end" font-size="11.5" fill="#191919">Wonka Bar - Fudge Mallows</text>
+<text x="616.9" y="197.0" font-size="11.5" font-weight="600" fill="#191919">$24,890</text>
+<path d="M304.0,218.0 L588.8,218.0 Q592.8,218.0 592.8,222.0 L592.8,232.0 Q592.8,236.0 588.8,236.0 L304.0,236.0 Z" fill="#257de0"><title>Wonka Bar - Nutty Crunch Surprise：$23,575</title></path>
+<text x="294" y="231.0" text-anchor="end" font-size="11.5" fill="#191919">Wonka Bar - Nutty Crunch Surprise</text>
+<text x="600.8" y="231.0" font-size="11.5" font-weight="600" fill="#191919">$23,575</text>
+<path d="M304.0,252.0 L396.3,252.0 Q400.3,252.0 400.3,256.0 L400.3,266.0 Q400.3,270.0 396.3,270.0 L304.0,270.0 Z" fill="#257de0"><title>Lickable Wallpaper：$7,860</title></path>
+<text x="294" y="265.0" text-anchor="end" font-size="11.5" fill="#191919">Lickable Wallpaper</text>
+<text x="408.3" y="265.0" font-size="11.5" font-weight="600" fill="#191919">$7,860</text>
+<path d="M304.0,286.0 L314.8,286.0 Q318.8,286.0 318.8,290.0 L318.8,300.0 Q318.8,304.0 314.8,304.0 L304.0,304.0 Z" fill="#257de0"><title>Kazookles：$1,206</title></path>
+<text x="294" y="299.0" text-anchor="end" font-size="11.5" fill="#191919">Kazookles</text>
+<text x="326.8" y="299.0" font-size="11.5" font-weight="600" fill="#191919">$1,206</text>
+<path d="M304.0,320.0 L307.3,320.0 Q311.3,320.0 311.3,324.0 L311.3,334.0 Q311.3,338.0 307.3,338.0 L304.0,338.0 Z" fill="#257de0"><title>Wonka Gum：$598</title></path>
+<text x="294" y="333.0" text-anchor="end" font-size="11.5" fill="#191919">Wonka Gum</text>
+<text x="319.3" y="333.0" font-size="11.5" font-weight="600" fill="#191919">$598</text>
+<path d="M304.0,354.0 L302.0,354.0 Q306.0,354.0 306.0,358.0 L306.0,368.0 Q306.0,372.0 302.0,372.0 L304.0,372.0 Z" fill="#257de0"><title>Everlasting Gobstopper：$130</title></path>
+<text x="294" y="367.0" text-anchor="end" font-size="11.5" fill="#191919">Everlasting Gobstopper</text>
+<text x="314.0" y="367.0" font-size="11.5" font-weight="600" fill="#191919">$130</text>
+<path d="M304.0,388.0 L302.0,388.0 Q306.0,388.0 306.0,392.0 L306.0,402.0 Q306.0,406.0 302.0,406.0 L304.0,406.0 Z" fill="#257de0"><title>Fizzy Lifting Drinks：$79</title></path>
+<text x="294" y="401.0" text-anchor="end" font-size="11.5" fill="#191919">Fizzy Lifting Drinks</text>
+<text x="314.0" y="401.0" font-size="11.5" font-weight="600" fill="#191919">$79</text>
+</svg>

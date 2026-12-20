@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="2021–2024 年度销售额">
+<style>text{font-family:PingFang SC, Microsoft YaHei, Segoe UI, system-ui, -apple-system, sans-serif;}</style>
+<rect width="760" height="360" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#191919">2021–2024 年度销售额</text>
+<text x="24" y="49" font-size="11.5" fill="#666666">销售额连续两年双位数增长，2024 年达到 46,968 美元</text>
+<text x="24" y="350" font-size="10" fill="#666666">数据：Candy_Sales.csv（10,194 行明细） · 口径：SUM(Sales)</text>
+<line x1="68.0" y1="314.0" x2="732.0" y2="314.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="58.0" y="318.0" text-anchor="end" font-size="11" fill="#666666">0k</text>
+<line x1="68.0" y1="255.0" x2="732.0" y2="255.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="58.0" y="259.0" text-anchor="end" font-size="11" fill="#666666">20k</text>
+<line x1="68.0" y1="196.0" x2="732.0" y2="196.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="58.0" y="200.0" text-anchor="end" font-size="11" fill="#666666">40k</text>
+<line x1="68.0" y1="137.0" x2="732.0" y2="137.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="58.0" y="141.0" text-anchor="end" font-size="11" fill="#666666">60k</text>
+<line x1="68.0" y1="78.0" x2="732.0" y2="78.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="58.0" y="82.0" text-anchor="end" font-size="11" fill="#666666">80k</text>
+<path d="M115.0,314.0 L115.0,232.6 Q115.0,228.6 119.0,228.6 L183.0,228.6 Q187.0,228.6 187.0,232.6 L187.0,314.0 Z" fill="#257de0"><title>2021：$28,954</title></path>
+<text x="151.0" y="220.6" text-anchor="middle" font-size="12" font-weight="600" fill="#191919">$28,954</text>
+<text x="151.0" y="334.0" text-anchor="middle" font-size="11.5" fill="#666666">2021</text>
+<path d="M281.0,314.0 L281.0,232.4 Q281.0,228.4 285.0,228.4 L349.0,228.4 Q353.0,228.4 353.0,232.4 L353.0,314.0 Z" fill="#257de0"><title>2022：$29,003</title></path>
+<text x="317.0" y="220.4" text-anchor="middle" font-size="12" font-weight="600" fill="#191919">$29,003</text>
+<text x="317.0" y="334.0" text-anchor="middle" font-size="11.5" fill="#666666">2022</text>
+<path d="M447.0,314.0 L447.0,209.3 Q447.0,205.3 451.0,205.3 L515.0,205.3 Q519.0,205.3 519.0,209.3 L519.0,314.0 Z" fill="#257de0"><title>2023：$36,859</title></path>
+<text x="483.0" y="197.3" text-anchor="middle" font-size="12" font-weight="600" fill="#191919">$36,859</text>
+<text x="483.0" y="334.0" text-anchor="middle" font-size="11.5" fill="#666666">2023</text>
+<path d="M613.0,314.0 L613.0,179.4 Q613.0,175.4 617.0,175.4 L681.0,175.4 Q685.0,175.4 685.0,179.4 L685.0,314.0 Z" fill="#257de0"><title>2024：$46,968</title></path>
+<text x="649.0" y="167.4" text-anchor="middle" font-size="12" font-weight="600" fill="#191919">$46,968</text>
+<text x="649.0" y="334.0" text-anchor="middle" font-size="11.5" fill="#666666">2024</text>
+</svg>

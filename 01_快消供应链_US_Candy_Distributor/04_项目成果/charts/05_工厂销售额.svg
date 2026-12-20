@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="284" viewBox="0 0 820 284" role="img" aria-label="各工厂发货销售额（2021–2024 合计）">
+<style>text{font-family:PingFang SC, Microsoft YaHei, Segoe UI, system-ui, -apple-system, sans-serif;}</style>
+<rect width="820" height="284" fill="#ffffff"/>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#191919">各工厂发货销售额（2021–2024 合计）</text>
+<text x="24" y="49" font-size="11.5" fill="#666666">两家巧克力工厂承担 92.88% 销售额；Sugar Shack 仅占 0.16%</text>
+<text x="24" y="274" font-size="10" fill="#666666">口径：按 products.factory 汇总，含加拿大订单</text>
+<line x1="274.0" y1="70" x2="274.0" y2="244" stroke="#c2c2c2" stroke-width="1"/>
+<text x="274.0" y="260" text-anchor="middle" font-size="10.5" fill="#666666">0</text>
+<line x1="389.0" y1="70" x2="389.0" y2="244" stroke="#e7e7e7" stroke-width="1"/>
+<text x="389.0" y="260" text-anchor="middle" font-size="10.5" fill="#666666">20,000</text>
+<line x1="504.0" y1="70" x2="504.0" y2="244" stroke="#e7e7e7" stroke-width="1"/>
+<text x="504.0" y="260" text-anchor="middle" font-size="10.5" fill="#666666">40,000</text>
+<line x1="619.0" y1="70" x2="619.0" y2="244" stroke="#e7e7e7" stroke-width="1"/>
+<text x="619.0" y="260" text-anchor="middle" font-size="10.5" fill="#666666">60,000</text>
+<line x1="734.0" y1="70" x2="734.0" y2="244" stroke="#e7e7e7" stroke-width="1"/>
+<text x="734.0" y="260" text-anchor="middle" font-size="10.5" fill="#666666">80,000</text>
+<path d="M274.0,82.0 L709.0,82.0 Q713.0,82.0 713.0,86.0 L713.0,96.0 Q713.0,100.0 709.0,100.0 L274.0,100.0 Z" fill="#257de0"><title>Lot&#x27;s O&#x27; Nuts：$76,340</title></path>
+<text x="264" y="95.0" text-anchor="end" font-size="11.5" fill="#191919">Lot&#x27;s O&#x27; Nuts</text>
+<text x="721.0" y="95.0" font-size="11.5" font-weight="600" fill="#191919">$76,340</text>
+<path d="M274.0,116.0 L588.3,116.0 Q592.3,116.0 592.3,120.0 L592.3,130.0 Q592.3,134.0 588.3,134.0 L274.0,134.0 Z" fill="#257de0"><title>Wicked Choccy&#x27;s：$55,353</title></path>
+<text x="264" y="129.0" text-anchor="end" font-size="11.5" fill="#191919">Wicked Choccy&#x27;s</text>
+<text x="600.3" y="129.0" font-size="11.5" font-weight="600" fill="#191919">$55,353</text>
+<path d="M274.0,150.0 L319.4,150.0 Q323.4,150.0 323.4,154.0 L323.4,164.0 Q323.4,168.0 319.4,168.0 L274.0,168.0 Z" fill="#257de0"><title>Secret Factory：$8,588</title></path>
+<text x="264" y="163.0" text-anchor="end" font-size="11.5" fill="#191919">Secret Factory</text>
+<text x="331.4" y="163.0" font-size="11.5" font-weight="600" fill="#191919">$8,588</text>
+<path d="M274.0,184.0 L277.4,184.0 Q281.4,184.0 281.4,188.0 L281.4,198.0 Q281.4,202.0 277.4,202.0 L274.0,202.0 Z" fill="#257de0"><title>The Other Factory：$1,282</title></path>
+<text x="264" y="197.0" text-anchor="end" font-size="11.5" fill="#191919">The Other Factory</text>
+<text x="289.4" y="197.0" font-size="11.5" font-weight="600" fill="#191919">$1,282</text>
+<path d="M274.0,218.0 L272.0,218.0 Q276.0,218.0 276.0,222.0 L276.0,232.0 Q276.0,236.0 272.0,236.0 L274.0,236.0 Z" fill="#257de0"><title>Sugar Shack：$221</title></path>
+<text x="264" y="231.0" text-anchor="end" font-size="11.5" fill="#191919">Sugar Shack</text>
+<text x="284.0" y="231.0" font-size="11.5" font-weight="600" fill="#191919">$221</text>
+</svg>

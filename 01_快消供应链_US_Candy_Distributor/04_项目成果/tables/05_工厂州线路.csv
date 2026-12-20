@@ -1,0 +1,21 @@
+﻿factory,state,rows,sales,gross_profit,margin_pct,avg_distance_miles
+Lot's O' Nuts,California,1125,15044.9,10401.0,69.13,482.9
+Wicked Choccy's,California,823,11394.0,7421.32,65.13,2212.8
+Lot's O' Nuts,New York,645,8757.81,6055.01,69.14,2133.0
+Lot's O' Nuts,Texas,569,7642.34,5278.34,69.07,900.2
+Wicked Choccy's,New York,436,5518.25,3594.11,65.13,728.0
+Wicked Choccy's,Texas,388,5140.5,3347.74,65.12,936.2
+Lot's O' Nuts,Pennsylvania,331,4338.55,2993.65,69.0,2075.7
+Lot's O' Nuts,Illinois,267,3539.21,2452.51,69.3,1434.5
+Lot's O' Nuts,Washington,269,3492.91,2415.91,69.17,1156.6
+Lot's O' Nuts,Ohio,262,3472.74,2400.24,69.12,1680.5
+Wicked Choccy's,Washington,221,3023.0,1969.64,65.16,2393.6
+Wicked Choccy's,Pennsylvania,227,2804.25,1826.99,65.15,638.7
+Wicked Choccy's,Illinois,210,2801.5,1825.22,65.15,768.3
+Lot's O' Nuts,Florida,209,2640.13,1820.73,68.96,1853.9
+Wicked Choccy's,Ohio,189,2479.75,1615.73,65.16,590.1
+Lot's O' Nuts,Michigan,147,2103.76,1450.86,68.97,1669.2
+Lot's O' Nuts,North Carolina,143,2045.61,1417.01,69.27,1859.4
+Wicked Choccy's,Florida,161,2009.25,1308.59,65.13,308.7
+Lot's O' Nuts,Virginia,109,1538.84,1059.24,68.83,1962.5
+Wicked Choccy's,Virginia,106,1490.0,970.2,65.11,464.6

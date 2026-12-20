@@ -1,0 +1,17 @@
+# 敏感信息：绝不提交
+API.txt
+.env
+*.key
+*.pem
+
+# macOS
+.DS_Store
+
+# Office 临时锁文件
+~$*
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
